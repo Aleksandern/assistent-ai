@@ -1,8 +1,11 @@
 # AssistantAI
 
-A real-time desktop AI assistant for macOS.
+A real-time desktop AI assistant.
 
 AssistantAI listens to a selected application (Zoom, Teams, Telegram, browsers, and other apps), detects spoken conversations, generates context-aware responses using an attached document and can analyze screenshots through its built-in web interface.
+
+## Demo
+🎬 [Watch the video ↗](https://www.loom.com/share/1f12da03d66747c0bf30bc3388b3cd66)
 
 Built as a personal engineering project to explore low-latency desktop AI, speech processing, context-aware conversations and screenshot analysis.
 
